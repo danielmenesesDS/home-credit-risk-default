@@ -61,3 +61,10 @@ Los CSV incluidos corresponden a los archivos de entrenamiento, prueba y plantil
 ## Nota
 
 Los resultados dependen de la partición de datos, las características y los parámetros definidos en el notebook. Las métricas reportadas deben interpretarse según el esquema de validación utilizado.
+
+## Interactive Prediction Dashboard
+
+The dashboard allows users to simulate credit applications
+and obtain an estimated probability of payment difficulties.
+
+![Home Credit Risk Dashboard](reports/figures/home_credit_risk_dashboard.png)

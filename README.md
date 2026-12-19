@@ -78,8 +78,3 @@ The project includes a credit risk prediction dashboard designed to simulate loa
 
 ![Home Credit Risk Dashboard](reports/figures/home_credit_risk_dashboard.png)
 
-## Notes
-
-Model performance depends on the data partition, selected features, and hyperparameters defined in the notebook. Reported metrics should be interpreted according to the validation strategy used.
-
-![Home Credit Risk Dashboard](reports/figures/home_credit_risk_dashboard.png)

@@ -1,12 +1,17 @@
 # Home Credit Risk — Default Probability Modeling
 
-Proyecto de analítica de riesgo crediticio y clasificación binaria para estimar la probabilidad de dificultades de pago de solicitantes de crédito.
+Credit risk analytics and binary classification project aimed at estimating the probability of payment difficulties among loan applicants.
 
-## Objetivo
+## Project Objective
 
-Construir y evaluar modelos de machine learning para predecir `TARGET`, donde `1` representa dificultades de pago y `0` representa ausencia de dificultades de pago. La métrica principal de evaluación es ROC-AUC.
+Build and evaluate machine learning models to predict `TARGET`, where:
 
-## Estructura del repositorio
+- `1` represents payment difficulties.
+- `0` represents no payment difficulties.
+
+The primary evaluation metric is ROC-AUC.
+
+## Repository Structure
 
 ```text
 home-credit-risk-default/
@@ -26,45 +31,55 @@ home-credit-risk-default/
 └── requirements.txt
 ```
 
-## Contenido del notebook
+## Notebook Overview
 
-El notebook documenta el flujo de trabajo: carga e inspección de datos, análisis exploratorio y visualización, preparación de variables, creación de características, entrenamiento de modelos, validación y comparación de rendimiento, generación de probabilidades y exportación del archivo de predicciones.
+The notebook documents the complete analytical workflow, including:
 
-## Cómo ejecutar
+- Data loading and initial inspection.
+- Exploratory Data Analysis (EDA) and data visualization.
+- Data preprocessing and feature engineering.
+- Machine learning model training.
+- Model validation and performance comparison.
+- Probability prediction and submission file generation.
 
-1. Clona o descarga este repositorio.
-2. Instala las dependencias indicadas en `requirements.txt`.
-3. Abre `notebooks/Home_Credit_Risk.ipynb` en Jupyter o Google Colab.
-4. Ejecuta las celdas en orden. El notebook busca los archivos CSV dentro de `data/raw/`.
-5. El archivo de predicciones se guarda en `output/submission.csv`.
+## Getting Started
 
-### Instalación
+1. Clone or download this repository.
+2. Install the dependencies listed in `requirements.txt`.
+3. Open `notebooks/Home_Credit_Risk.ipynb` using Jupyter Notebook or Google Colab.
+4. Run the notebook cells in order. The notebook loads the CSV files from `data/raw/`.
+5. The prediction file is saved to `output/submission.csv`.
+
+### Installation
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## Datos
+## Dataset
 
-Los CSV incluidos corresponden a los archivos de entrenamiento, prueba y plantilla de envío utilizados en este proyecto. Conserva sus nombres y ubicación para que las rutas relativas del notebook funcionen correctamente.
+The repository includes the training dataset, test dataset, and sample submission file used in this project.
 
-## Tecnologías
+Keep the original filenames and directory structure to ensure that the notebook's relative file paths work correctly.
+
+## Technologies Used
 
 - Python
-- pandas y NumPy
-- Matplotlib y Seaborn
+- pandas and NumPy
+- Matplotlib and Seaborn
 - scikit-learn
 - LightGBM
 - XGBoost
 - Jupyter Notebook
 
-## Nota
+## Dashboard Preview
 
-Los resultados dependen de la partición de datos, las características y los parámetros definidos en el notebook. Las métricas reportadas deben interpretarse según el esquema de validación utilizado.
+The project includes a credit risk prediction dashboard designed to simulate loan applications and display estimated default risk.
 
-## Interactive Prediction Dashboard
+![Home Credit Risk Dashboard](reports/figures/home_credit_risk_dashboard.png)
 
-The dashboard allows users to simulate credit applications
-and obtain an estimated probability of payment difficulties.
+## Notes
+
+Model performance depends on the data partition, selected features, and hyperparameters defined in the notebook. Reported metrics should be interpreted according to the validation strategy used.
 
 ![Home Credit Risk Dashboard](reports/figures/home_credit_risk_dashboard.png)
